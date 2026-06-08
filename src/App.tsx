@@ -30,19 +30,6 @@ const labelStyle: React.CSSProperties = {
   color: "#444",
 };
 
-const buttonStyle: React.CSSProperties = {
-  width: "100%",
-  padding: "8px 0",
-  background: "#0057b8",
-  color: "#fff",
-  border: "none",
-  borderRadius: 4,
-  fontSize: 13,
-  fontWeight: 600,
-  cursor: "pointer",
-  marginTop: 4,
-};
-
 function Field({
   label,
   value,
